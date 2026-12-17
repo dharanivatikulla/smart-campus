@@ -2,7 +2,7 @@ import os
 import requests
 import streamlit as st
 
-API = os.getenv("API_URL", "http://localhost:5000/api")
+API = os.getenv("API_URL", "https://smart-campus-o3ou.onrender.com/api")
 BRANCHES = ["", "CSE", "ECE", "EEE", "MECH", "CIVIL", "IT"]
 SECTIONS = {
     "Announcements": ("announcement", {"faculty", "admin"}),
